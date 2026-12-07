@@ -9,8 +9,28 @@ github: "https://github.com/komxun/Design-of-an-Autonomous-Drone"
 featured: true
 order: 1
 cover:
-  src: "/images/projects/avdc_gdp.png"
+  src: "/images/projects/avdc_gdp/IMG_3588.png"
 ---
+
+<div class="gallery gallery--strip">
+  <div class="marquee">
+    <a class="wide" href="/images/projects/avdc_gdp/IMG_3579.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3579.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3580.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3580.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3581.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3581.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3582.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3582.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3583.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3583.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3584.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3584.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3585.png" target="_blank" rel="noopener"><img src="/images/projects/avdc_gdp/IMG_3585.png" alt="AVDC GDP project" loading="lazy" /></a>
+    <!-- Duplicate set for a seamless loop (aria-hidden). -->
+    <a class="wide" href="/images/projects/avdc_gdp/IMG_3579.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3579.png" alt="" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3580.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3580.png" alt="" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3581.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3581.png" alt="" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3582.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3582.png" alt="" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3583.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3583.png" alt="" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3584.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3584.png" alt="" loading="lazy" /></a>
+    <a href="/images/projects/avdc_gdp/IMG_3585.png" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="/images/projects/avdc_gdp/IMG_3585.png" alt="" loading="lazy" /></a>
+  </div>
+</div>
 
 ## Summary
 
@@ -41,3 +61,8 @@ in an indoor arena.
 The team conducted indoor tests and a flight demonstration to validate target
 identification and tracking. The [project repository](https://github.com/komxun/Design-of-an-Autonomous-Drone)
 contains the project write-up, system overview and code.
+
+<div class="video-embed">
+  <iframe width="1081" height="608" src="https://www.youtube.com/embed/sPrinGaz7Mw" title="Autonomous UAV for Target Detection and Tracking" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+

@@ -17,6 +17,30 @@ const focusAreas = [
   "Optimisation",
 ];
 
+const workPillars = [
+  {
+    title: "Agile & Scrum",
+    image: "/images/aboutme/scrum.png",
+    imageAlt: "Scrum sprint cycle: plan, design, develop, test, review, deploy",
+    detail:
+      "Add a brief description of how you plan, iterate and deliver work in short, focused cycles.",
+  },
+  {
+    title: "Documentation",
+    image: "/images/aboutme/doc.png",
+    imageAlt: "Technical notes and documentation in Obsidian and OneNote",
+    detail:
+      "Add a brief description of how you document your work so it stays clear, reproducible and easy to build on.",
+  },
+  {
+    title: "Connecting the dots",
+    image: "/images/aboutme/cdot.png",
+    imageAlt: "Hand-drawn mind map linking aerospace concepts and equations",
+    detail:
+      "Add a brief description of how you link ideas across disciplines to turn theory into working systems.",
+  },
+];
+
 const timeline = [
   {
     period: "2024 — 2026",
@@ -63,11 +87,27 @@ const timeline = [
           are both provably safe and genuinely adaptive? This site collects my
           research, engineering projects, software and technical writing.
         </p>
-        <!-- <p>
-          When I'm not working on autonomy, I enjoy explaining engineering
-          concepts through <a href="/videos/">video</a> and
-          <a href="/knowledge/">writing</a>.
-        </p> -->
+
+        <div class="work-block">
+          <p class="section-label">How I work</p>
+          <h2 class="work-title">The pillars behind my work.</h2>
+          <div class="work-grid">
+            {
+              workPillars.map((pillar, i) => (
+                <article class="card work-card">
+                  <div class="work-media">
+                    <img src={pillar.image} alt={pillar.imageAlt} loading="lazy" />
+                  </div>
+                  <div class="work-body">
+                    <span class="work-index">{String(i + 1).padStart(2, "0")}</span>
+                    <h3>{pillar.title}</h3>
+                    <p>{pillar.detail}</p>
+                  </div>
+                </article>
+              ))
+            }
+          </div>
+        </div>
       </div>
 
       <aside class="about-aside">
@@ -220,6 +260,67 @@ const timeline = [
 
   .about-socials a:hover {
     color: var(--color-accent);
+  }
+
+  .work-block {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .work-title {
+    margin-top: 6px;
+    margin-bottom: 24px;
+    font-size: 1.4rem;
+  }
+
+  .work-grid {
+    display: grid;
+    gap: 16px;
+  }
+
+  .work-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .work-media {
+    background: #000;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .work-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .work-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 4px 20px 20px;
+  }
+
+  .work-index {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    letter-spacing: 0.04em;
+  }
+
+  .work-card h3 {
+    font-size: 1.15rem;
+  }
+
+  .work-card p {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
   }
 
   .timeline-section {
