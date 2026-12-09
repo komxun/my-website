@@ -3,6 +3,7 @@ title: "Human-Intent-Driven Mission Planning for Optimal Checkpoint Generation o
 description: "This research proposes a new class of intent-based autonomous mission planning that converts human-authored constraints into dynamically generated, globally consistent flight checkpoints. The approach provides a bridge between human mission intent and autonomous flight execution in GNSS-denied, map-poor or dynamically changing environments."
 date: 2026-09-01
 status: "ongoing"
+area: "Mission Planning"
 tags: ["Command and Control", "mission planning", "UAS"]
 # venue: "IEEE, International Conference on Control, Automation and Diagnosis (ICCAD), 2025"
 authors: ["K. Tamanakijprasart"]

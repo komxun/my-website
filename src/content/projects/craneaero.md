@@ -32,7 +32,7 @@ cover:
 ## Summary
 
 A guidance stack that steers a UAV to a goal while avoiding static and moving
-obstacles, validated in a software-in-the-loop simulation.
+obstacles, validated in a software-in-the-loop (SITL) and process-in-the-loop (PITL) simulation.
 
 ## Highlights
 

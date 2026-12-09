@@ -13,8 +13,9 @@ cover:
 ---
 
 ## Summary
-
-A framework for coordinating multiple UAVs to maintain formations, split and
-re-merge around obstacles, and cover an area cooperatively.
+This project, funded by DSTL (Defence Science and Technology Laboratory) and QinetiQ, envisions a collaborative force where crewed and uncrewed systems (UxS) work in tandem, marking a paradigm shift in the execution of mission tasks. The task involves integration of innovative algorithms within a military-grade synthetic environment to enable seamless coordination and decision-making among multiple autonomous agents.
 
 
+<div class="video-embed">
+<iframe width="1275" height="717" src="https://www.youtube.com/embed/RZYBFZPbbAY" title="Adaptive UAVs Formation Flying | Collaborative Collision Avoidance &amp; Split–Rejoin" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>

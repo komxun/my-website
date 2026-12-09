@@ -17,7 +17,7 @@ const { Content } = await render(entry);
 const meta = [entry.data.language, formatDate(entry.data.date)];
 if (entry.data.stars != null) meta.push(`★ ${entry.data.stars}`);
 
-const links = [{ label: "View on GitHub", href: entry.data.github }];
+const links = entry.data.github ? [{ label: "View on GitHub", href: entry.data.github }] : [];
 if (entry.data.demo) links.push({ label: "Live demo", href: entry.data.demo });
 if (entry.data.docs) links.push({ label: "Documentation", href: entry.data.docs });
 ---

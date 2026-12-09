@@ -73,7 +73,7 @@ const implementations = defineCollection({
     language: z.string().default("Python"),
     date: z.coerce.date(),
     tags,
-    github: z.string().url(),
+    github: z.string().url().optional(),
     demo: z.string().url().optional(),
     docs: z.string().url().optional(),
     stars: z.number().optional(),

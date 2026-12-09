@@ -1,4 +1,4 @@
----
+﻿---
 title: "ArduPilot Software-in-the-Loop (SITL) with Gazebo and ROS 2"
 description: "A practical guide to setting up and running ArduPilot software-in-the-loop simulations with Gazebo, MAVProxy and ROS2."
 language: "ArduPilot | Gazebo | ROS 2"
@@ -18,6 +18,15 @@ This guide walks through an ArduPilot software-in-the-loop (SITL) environment
 on Ubuntu 22.04, using ArduCopter, MAVProxy, QGroundControl, ROS 2 Humble and
 MAVROS. It starts with the required installations, then shows how to run a
 basic simulated vehicle and connect it to a Gazebo world.
+
+<div class="video-embed video-embed--tall">
+  <iframe
+    src="https://komxun.github.io/ardupilot-ros2-sitl/index/"
+    title="ArduPilot SITL with Gazebo and ROS 2 documentation"
+    loading="lazy"
+    allowfullscreen
+  ></iframe>
+</div>
 
 <!-- ## Running a simulation
 
@@ -41,3 +50,4 @@ for dependencies and platform-specific instructions, or browse the
 [source on GitHub](https://github.com/komxun/ardupilot-ros2-sitl).
 The installation pages recommend checking upstream ArduPilot and ROS 2
 documentation for the latest version-specific commands.
+

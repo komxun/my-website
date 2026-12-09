@@ -18,6 +18,9 @@ order: 2
 ---
 
 ## Overview
+<div class="video-embed">
+<iframe width="1275" height="717" src="https://www.youtube.com/embed/RZYBFZPbbAY" title="Adaptive UAVs Formation Flying | Collaborative Collision Avoidance &amp; Split–Rejoin" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 This research proposes a cooperative multi-agent path planning strategy that integrates DNDI-based leader–follower formation control with IFDS-based obstacle avoidance. The approach enables agents to navigate static and dynamic environments while maintaining safe separation, even without inter-agent communication.
 

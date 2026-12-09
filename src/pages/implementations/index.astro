@@ -11,7 +11,7 @@ const entries = (await getCollection("implementations", ({ data }) => !data.draf
 );
 
 function externalLinks(data: (typeof entries)[number]["data"]) {
-  const links = [{ label: "GitHub", href: data.github }];
+  const links = data.github ? [{ label: "GitHub", href: data.github }] : [];
   if (data.demo) links.push({ label: "Demo", href: data.demo });
   if (data.docs) links.push({ label: "Docs", href: data.docs });
   return links;
@@ -25,7 +25,7 @@ function externalLinks(data: (typeof entries)[number]["data"]) {
   <PageHeader
     label="Implementations"
     title="From theory to practice."
-    description="Implementations, algorithms and engineering tools. Each entry links straight to its GitHub repository."
+    description="Implementations, algorithms and engineering tools. GitHub links are included where available."
   />
 
   <section class="section">
@@ -50,7 +50,7 @@ function externalLinks(data: (typeof entries)[number]["data"]) {
             ))}
           </div>
         ) : (
-          <EmptyState message="Add a Markdown file to src/content/implementations/ (with a github URL) to feature a repository." />
+          <EmptyState message="Add a Markdown file to src/content/implementations/ to feature an implementation." />
         )
       }
     </div>

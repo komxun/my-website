@@ -2,10 +2,10 @@
 title: "Missile Modelling with Simulink"
 description: "A MATLAB and Simulink model of an Unmanned Aircraft System (UAS), capturing full 6-DOF flight dynamics of a missile."
 language: "MATLAB | Simulink"
-date: 2025-02-01
+date: 2023-02-01
 tags: ["simulink", "matlab", "modeling", "simulation", "flight-dynamics"]
 github: "https://github.com/komxun/UAS-Modeling-and-Simulation"
-stars: 2
+# stars: 2
 featured: true
 order: 10
 cover:
@@ -42,3 +42,5 @@ The system is implemented two ways, in parallel:
 
 See the [repository](https://github.com/komxun/UAS-Modeling-and-Simulation) for
 the full model, scripts and figures.
+
+

@@ -2,6 +2,7 @@
 title: "Autonomous Path Selection of Unmanned Aerial Vehicle in Dynamic Environment Using Reinforcement Learning"
 description: "Deep reinforcement learning selects a UAV's path and speed to navigate around obstacles while staying close to its planned route."
 date: 2025-01-10
+area: "Collision Avoidance"
 status: "completed"
 tags: ["path-planning", "collision-avoidance", "reinforcement-learning"]
 venue: "AIAA SciTech 2025 Forum"

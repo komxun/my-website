@@ -1,44 +1,63 @@
 ---
 title: "ArduPilot Processor-in-the-Loop (PITL) with Gazebo and Jetson Orin Nano"
-description: "A practical guide to setting up and running ArduPilot processor-in-the-loop simulations with Gazebo, MAVProxy and ROS2."
-language: "ArduPilot | Gazebo | ROS 2"
-date: 2025-02-01
-tags: ["ardupilot", "pitl", "gazebo", "ros2"]
-github: "https://github.com/komxun/ardupilot-ros2-pitl"
+description: "A companion-computer-in-the-loop setup connecting ArduPilot and Gazebo SITL to autonomy algorithms running on a Jetson Orin Nano."
+language: "ArduPilot | Gazebo | ROS 2 | Jetson"
+date: 2026-06-15
+tags: ["ardupilot", "pitl", "gazebo", "ros2", "mavros", "companion-computer"]
+# github: "https://github.com/komxun/ardupilot-ros2-pitl"
 docs: "https://komxun.github.io/ardupilot-ros2-sitl/index/"
 featured: true
 order: 10
 cover:
   src: "/images/software/pitl.png"
 ---
-Content to be added soon!
 
-<!-- ## What it covers
+![ArduPilot Gazebo SITL connected to a Jetson Orin Nano and a separate ground-station laptop](/images/software/pitl.png)
 
-This guide walks through an ArduPilot software-in-the-loop (SITL) environment
-on Ubuntu 22.04, using ArduCopter, MAVProxy, QGroundControl, ROS 2 Humble and
-MAVROS. It starts with the required installations, then shows how to run a
-basic simulated vehicle and connect it to a Gazebo world.
+## Overview
 
-## Running a simulation
+This setup extends an ArduPilot and Gazebo software-in-the-loop simulation by
+placing a Jetson Orin Nano in the loop as the companion processor. The first
+laptop runs the simulated vehicle and ArduPilot SITL, while the Jetson runs
+MAVROS and the autonomy algorithms. ROS 2/DDS traffic is carried over a wired
+Ethernet link, and a second laptop provides the ground-control station and
+Foxglove visualisation over Wi-Fi/TCP.
 
-After installing ArduPilot SITL and the Gazebo plugin, start the Iris world
-in Gazebo, then launch the matching ArduCopter model in another terminal:
+In other words, the aircraft and autopilot remain simulated, but the companion
+computing stack is tested on deployment-like embedded hardware. This makes the
+setup a useful intermediate step between pure SITL and testing on a real
+vehicle.
 
-```bash
-gz sim -v4 -r iris_runway.sdf
-sim_vehicle.py -v ArduCopter -f gazebo-iris --model JSON --map --console
-```
+## System architecture
 
-The `gazebo-iris` frame and `--model JSON` connect SITL to the Gazebo vehicle;
-Gazebo needs to be running before SITL starts. The guide also covers a basic
-SITL launch without Gazebo, optional ground-control tools, and ROS 2
-integration.
+- **Simulation laptop** — runs Gazebo and ArduPilot SITL
+- **Jetson Orin Nano** — runs MAVROS, sensor-processing nodes and autonomy algorithms
+- **Wired Ethernet** — provides the ROS 2/DDS connection between the Jetson and simulation laptop
+- **Ground-station laptop** — runs the GCS and Foxglove GUI through the Wi-Fi/TCP link
+- **MAVProxy/MAVROS** — expose and route MAVLink telemetry between the simulation, companion computer and operator tools
 
-## Resources
+## What I learned
 
-Follow the [full setup and running guide](https://komxun.github.io/ardupilot-ros2-sitl/index/)
-for dependencies and platform-specific instructions, or browse the
-[source on GitHub](https://github.com/komxun/ardupilot-ros2-sitl).
-The installation pages recommend checking upstream ArduPilot and ROS 2
-documentation for the latest version-specific commands. -->
+- How to configure a direct Ethernet connection between the simulation computer and companion computer
+- How to assign and manage static IP addresses across multiple machines and network interfaces
+- How to use SSH and tmux for remote access, persistent sessions and repeatable startup procedures
+- How MAVProxy and MAVROS fit into the telemetry chain between ArduPilot, ROS 2 and the ground station
+- How ROS 2/DDS discovery behaves across a multi-machine network
+- How separating simulation, autonomy and operator visualisation across machines changes integration and debugging
+
+## Challenges
+
+- Keeping wired and wireless network configuration consistent across three machines
+- Understanding which traffic uses MAVLink, ROS 2 topics or DDS discovery
+- Integrating Gazebo, ArduPilot SITL, MAVROS and the companion-computer algorithms into one repeatable workflow
+- Diagnosing whether a failure originated in the simulator, network, MAVLink connection, ROS 2 graph or autonomy code
+- Reproducing the full startup sequence reliably across multiple terminals and machines
+
+## Outcome
+
+The setup demonstrates an end-to-end development pipeline: a simulated aircraft
+in Gazebo, ArduPilot telemetry and control, autonomy algorithms executing on
+the Jetson, and operator monitoring on a separate ground-station laptop. The
+underlying SITL installation steps are documented in the
+[ArduPilot SITL guide](https://komxun.github.io/ardupilot-ros2-sitl/index/).
+
